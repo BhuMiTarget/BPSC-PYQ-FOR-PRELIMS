@@ -1,3 +1,0 @@
-git add your-large-file.zip
-git commit -m "Add large file"
-git push origin main
